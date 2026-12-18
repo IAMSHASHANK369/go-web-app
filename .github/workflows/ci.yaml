@@ -33,7 +33,9 @@ jobs:
       - name: Run golanci-lint
         uses: golangci/golangci-lint-action@v6
         with:
-          version: v1.61.0
+          version: latest
+          install-mode: binary
+          skip-cache: true
   
   push:
     runs-on: ubuntu-latest
